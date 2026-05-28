@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" fill="currentColor">
+  <!-- NUDO wordmark - serif robusto apilado, inspirado en el original de la presentación -->
+  <!-- Row 1: NU + small 'p' superscript -->
+  <text x="0" y="125" font-family="'Fraunces', 'Recoleta', 'Bree Serif', Georgia, serif"
+        font-weight="700" font-size="170" font-style="normal" letter-spacing="-6">NU</text>
+  <text x="278" y="80" font-family="'Fraunces', 'Recoleta', Georgia, serif"
+        font-weight="700" font-size="70" font-style="italic">p</text>
+  <!-- Row 2: DO + small 's' subscript prefix -->
+  <text x="38" y="265" font-family="'Fraunces', 'Recoleta', Georgia, serif"
+        font-weight="700" font-size="55" font-style="italic">s</text>
+  <text x="80" y="265" font-family="'Fraunces', 'Recoleta', 'Bree Serif', Georgia, serif"
+        font-weight="700" font-size="170" letter-spacing="-6">DO</text>
+</svg>

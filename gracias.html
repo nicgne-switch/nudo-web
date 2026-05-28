@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
   <style>
@@ -18,31 +18,57 @@
       justify-content: center;
       text-align: center;
       padding: 4rem 1.5rem;
-      background: var(--cream);
+      background: var(--obsidian);
+      color: var(--pearl);
+      position: relative;
+      overflow: hidden;
     }
-    .thanks__inner { max-width: 620px; }
+    .thanks__mascot {
+      position: absolute;
+      width: 60vw;
+      max-width: 600px;
+      right: -10%;
+      bottom: -10%;
+      opacity: .12;
+    }
+    .thanks__inner { max-width: 640px; position: relative; z-index: 1; }
     .thanks__mark {
-      width: 90px; height: 90px;
+      width: 88px; height: 88px;
       margin: 0 auto 2rem;
-      color: var(--terracotta);
+      color: var(--pink);
       animation: drawIn 1.2s var(--ease) forwards;
     }
     .thanks h1 {
       font-family: var(--font-display);
-      font-size: clamp(2.2rem, 5vw, 3.8rem);
-      color: var(--ink);
+      font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+      color: var(--pearl);
       font-weight: 500;
-      line-height: 1.05;
-      margin-bottom: 1rem;
+      line-height: 1.02;
+      margin-bottom: 1.2rem;
+      letter-spacing: -.02em;
     }
-    .thanks h1 em { color: var(--terracotta); font-style: italic; }
-    .thanks p { color: var(--text-mute); font-size: 1.1rem; margin-bottom: 2rem; }
-    .thanks__actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
-    @keyframes drawIn { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .thanks h1 em { color: var(--pink); font-style: italic; }
+    .thanks p {
+      color: var(--text-mute-dark);
+      font-size: 1.1rem;
+      margin-bottom: 2.2rem;
+      line-height: 1.6;
+    }
+    .thanks__actions {
+      display: flex; gap: .8rem;
+      justify-content: center; flex-wrap: wrap;
+    }
+    @keyframes drawIn {
+      from { transform: scale(.6); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
   </style>
 </head>
 <body>
   <section class="thanks">
+    <div class="thanks__mascot" aria-hidden="true">
+      <img src="assets/img/mascot.png" alt="" style="width:100%;height:auto;" />
+    </div>
     <div class="thanks__inner">
       <svg class="thanks__mark" viewBox="0 0 100 100" fill="none">
         <circle cx="50" cy="50" r="46" stroke="currentColor" stroke-width="2"/>
