@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nudo — Decisiones con sentido para estudiantes en transición</title>
+  <meta name="description" content="Nudo es un ecosistema de orientación vocacional y profesional que transforma el perfil del estudiante en dirección. Talleres, inmersiones y rutas académicas globales." />
+  <meta name="theme-color" content="#1A2E2A" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nudo — Decisiones con sentido" />
+  <meta property="og:description" content="Un lazo suelto es solo una posibilidad. Un nudo es una decisión." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+</head>
+<body>
+
+  <!-- ========= NAV ========= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#top" class="brand" aria-label="Nudo - inicio">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 20 C 8 8, 32 8, 32 20 C 32 32, 8 32, 8 20 Z" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M14 14 C 22 22, 22 22, 26 26 M26 14 C 22 22, 22 22, 14 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">Nudo</span>
+      </a>
+      <nav class="nav__menu" aria-label="Navegación principal">
+        <a href="#que-es">Qué es</a>
+        <a href="#ecosistema">Ecosistema</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#para-quien">Para quién</a>
+        <a href="#equipo">Equipo</a>
+      </nav>
+      <a href="#agendar" class="btn btn--primary nav__cta">Agendar un espacio</a>
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========= HERO ========= -->
+  <section class="hero" id="top">
+    <div class="hero__bg" aria-hidden="true">
+      <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="rope" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#C9744F" stop-opacity=".7"/>
+            <stop offset="1" stop-color="#1A2E2A" stop-opacity=".4"/>
+          </linearGradient>
+        </defs>
+        <path class="rope-path" d="M-50,420 C200,320 350,520 600,360 C 850,200 1000,500 1300,300"
+              stroke="url(#rope)" stroke-width="2" fill="none" />
+        <path class="rope-path rope-path--2" d="M-50,460 C200,360 350,560 600,400 C 850,240 1000,540 1300,340"
+              stroke="url(#rope)" stroke-width="1" fill="none" opacity=".4"/>
+      </svg>
+    </div>
+
+    <div class="container hero__inner">
+      <p class="eyebrow">Orientación vocacional · Bogotá · 2026</p>
+      <h1 class="hero__title">
+        Un lazo suelto es solo una <em>posibilidad</em>.
+        <br/>Un <span class="hl">nudo</span> es una <em>decisión</em>.
+      </h1>
+      <p class="hero__sub">
+        Acompañamos a estudiantes de 8° a 11° a transformar su talento en
+        <strong>dirección</strong>: a través de experiencias reales, assessments
+        situacionales e inteligencia artificial que perfila su trayectoria.
+      </p>
+      <div class="hero__cta">
+        <a href="#agendar" class="btn btn--primary btn--lg">Agendar una conversación</a>
+        <a href="#que-es" class="btn btn--ghost btn--lg">Conocer Nudo</a>
+      </div>
+
+      <div class="hero__stats">
+        <div><strong>4</strong><span>experiencias del ecosistema</span></div>
+        <div><strong>8°–11°</strong><span>grados de acompañamiento</span></div>
+        <div><strong>5</strong><span>tipos de nudo (modelos)</span></div>
+        <div><strong>Global</strong><span>red de aliados académicos</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= MARQUEE ========= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Anclar</span><span>·</span>
+      <span>Tensionar</span><span>·</span>
+      <span>Entrelazar</span><span>·</span>
+      <span>Asegurar</span><span>·</span>
+      <span>Anclar</span><span>·</span>
+      <span>Tensionar</span><span>·</span>
+      <span>Entrelazar</span><span>·</span>
+      <span>Asegurar</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ========= QUÉ ES ========= -->
+  <section class="section section--cream" id="que-es">
+    <div class="container">
+      <header class="section__head">
+        <span class="kicker">01 · Qué es Nudo</span>
+        <h2 class="section__title">Un ecosistema donde cada experiencia tiene un propósito.</h2>
+        <p class="section__lead">
+          Sustituimos los diagnósticos tradicionales por <em>experiencias de validación</em>.
+          Escenarios prácticos donde el estudiante reconoce sus habilidades,
+          competencias y valores, y se pone a prueba en la acción directa.
+        </p>
+      </header>
+
+      <div class="pillars">
+        <article class="pillar">
+          <span class="pillar__num">01</span>
+          <h3>Anclar</h3>
+          <p>Para que el estudiante se reconozca y sepa dónde está parado.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">02</span>
+          <h3>Tensionar</h3>
+          <p>Para que aprenda a cuestionar y no acepte lo obvio.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">03</span>
+          <h3>Entrelazar</h3>
+          <p>Para que conecte su aprendizaje con los desafíos de la realidad.</p>
+        </article>
+        <article class="pillar">
+          <span class="pillar__num">04</span>
+          <h3>Asegurar</h3>
+          <p>Para que sus decisiones tengan sustento y se sostengan en el tiempo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= ECOSISTEMA ========= -->
+  <section class="section" id="ecosistema">
+    <div class="container">
+      <header class="section__head section__head--left">
+        <span class="kicker">02 · El ecosistema</span>
+        <h2 class="section__title">Cuatro experiencias que se enlazan.</h2>
+        <p class="section__lead">
+          Talleres, inmersiones, exploraciones profesionales y rutas académicas globales.
+          Cada componente nutre al siguiente — y al perfil del estudiante.
+        </p>
+      </header>
+
+      <div class="experiences">
+        <article class="experience">
+          <div class="experience__num">01</div>
+          <h3>Experiencias Nudo</h3>
+          <p>Talleres en colegio (8°–11°). Retos, simulaciones y dinámicas de criterio que fortalecen el <em>perfil Nudo</em> del estudiante.</p>
+          <ul class="tags">
+            <li>Retos individuales</li>
+            <li>Toma de decisión</li>
+            <li>Reflexión guiada</li>
+            <li>Perfil Nudo</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="experience__num">02</div>
+          <h3>Live Connection</h3>
+          <p>Salidas pedagógicas inmersivas en alianza con <strong>Trending Tours</strong>. La excursión se convierte en validación real.</p>
+          <ul class="tags">
+            <li>Destinos retadores</li>
+            <li>Experiencias transformadoras</li>
+            <li>Actividades inmersivas</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="experience__num">03</div>
+          <h3>Nudo Inmersión</h3>
+          <p>Acercamiento directo a áreas de estudio y entornos profesionales: clases universitarias, mentorías, jornadas con expertos.</p>
+          <ul class="tags">
+            <li>Universidades</li>
+            <li>Mentores</li>
+            <li>Contextos reales</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="experience__num">04</div>
+          <h3>Nudo Pathways</h3>
+          <p>Rutas académicas globales en alianza con <strong>YouTooProject</strong>. Universidades, becas, visados y programas internacionales.</p>
+          <ul class="tags">
+            <li>Aliados globales</li>
+            <li>Asesoría académica</li>
+            <li>Logística y visados</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= PROCESO ========= -->
+  <section class="section section--dark" id="proceso">
+    <div class="container">
+      <header class="section__head">
+        <span class="kicker kicker--light">03 · El proceso</span>
+        <h2 class="section__title section__title--light">Un proceso que evoluciona con el estudiante.</h2>
+        <p class="section__lead section__lead--light">
+          Cada institución implementa el modelo según su realidad. Cinco nudos, una sola dirección.
+        </p>
+      </header>
+
+      <div class="knots">
+        <div class="knot">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M10 30 C 10 10, 50 10, 50 30 C 50 50, 10 50, 10 30 Z M20 20 C 30 30, 30 30, 40 40" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          <h4>Nudo Corredizo</h4>
+          <span>Descubrimiento</span>
+          <p>Darse permiso de cambiar y seguir buscando.</p>
+        </div>
+        <div class="knot">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M15 20 C 25 10, 35 30, 45 20 M15 40 C 25 30, 35 50, 45 40" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          <h4>Nudo de Ocho</h4>
+          <span>Autoconocimiento</span>
+          <p>Aprender a sostenerse con seguridad y equilibrio.</p>
+        </div>
+        <div class="knot">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="6" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M30 6 L30 22 M30 38 L30 54 M6 30 L22 30 M38 30 L54 30 M14 14 L22 22 M38 38 L46 46 M46 14 L38 22 M22 38 L14 46" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h4>Nudo Margarita</h4>
+          <span>Exploración</span>
+          <p>Multiplicar las miradas sobre nuestra propia vida.</p>
+        </div>
+        <div class="knot">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M10 30 L50 30 M20 15 C 35 25, 35 35, 20 45 M40 15 C 25 25, 25 35, 40 45" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+          <h4>Nudo Ballestrinque</h4>
+          <span>Proyección</span>
+          <p>Encontrar el lugar donde nuestra historia transforma.</p>
+        </div>
+        <div class="knot">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M10 30 C 20 20, 25 40, 35 30 C 45 20, 50 40, 50 30" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M10 35 C 20 25, 25 45, 35 35 C 45 25, 50 45, 50 35" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".5"/></svg>
+          <h4>Nudo de Pescador</h4>
+          <span>Construcción</span>
+          <p>Unir lo que somos con lo que hacemos.</p>
+        </div>
+      </div>
+
+      <div class="closing-knot">
+        <div class="closing-knot__art" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="50" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M30 60 C 60 30, 60 90, 90 60 M60 30 C 30 60, 90 60, 60 90" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          </svg>
+        </div>
+        <div>
+          <span class="kicker kicker--light">El cierre</span>
+          <h3>Nudo Llano <em>— integración</em></h3>
+          <p>El nudo clásico que une dos extremos de una misma cuerda. Cuando descubrimiento, autoconocimiento, exploración y construcción se encuentran, la cuerda deja de ser un cabo suelto para convertirse en un círculo cerrado de propósito.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= PARA QUIÉN ========= -->
+  <section class="section section--cream" id="para-quien">
+    <div class="container">
+      <header class="section__head section__head--left">
+        <span class="kicker">04 · Para quién</span>
+        <h2 class="section__title">Un ecosistema. Cuatro audiencias.</h2>
+      </header>
+
+      <div class="audiences">
+        <article class="audience">
+          <header><span>Colegios</span><i></i></header>
+          <h3>Datos accionables del perfil de tus estudiantes.</h3>
+          <p>Talleres in-house para 8°–11°, reporte por estudiante y por curso, módulo de assessment estudiante–docente, y respaldo pedagógico de psicólogos con 35+ años de experiencia.</p>
+          <a href="#agendar" class="link-arrow">Hablemos con tu rector →</a>
+        </article>
+
+        <article class="audience">
+          <header><span>Familias</span><i></i></header>
+          <h3>Tu hijo, con dirección — no con dudas.</h3>
+          <p>Mensualidad opcional para acceder al ecosistema completo: assessments, salidas inmersivas, mentorías y ruta académica global con seguimiento del padre/madre en plataforma.</p>
+          <a href="#agendar" class="link-arrow">Inscribir un estudiante →</a>
+        </article>
+
+        <article class="audience">
+          <header><span>Estudiantes</span><i></i></header>
+          <h3>Tu perfil vive, evoluciona y conecta.</h3>
+          <p>Desde 8° construyes tu Perfil Nudo: experiencias validadas, sello "Hecho Nudo" para tus aplicaciones, conexión con mentores y oportunidades reales.</p>
+          <a href="#agendar" class="link-arrow">Quiero saber más →</a>
+        </article>
+
+        <article class="audience">
+          <header><span>Empresas</span><i></i></header>
+          <h3>Talento joven verificado por experiencia.</h3>
+          <p>Pronto: acceso a nuestra red de perfiles madurados — estudiantes con trayectoria validada, no con CVs vacíos. Headhunting con sustento.</p>
+          <a href="#agendar" class="link-arrow">Co-crear talento →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= EQUIPO ========= -->
+  <section class="section" id="equipo">
+    <div class="container">
+      <header class="section__head">
+        <span class="kicker">05 · El equipo detrás del enlace</span>
+        <h2 class="section__title">Psicología, pedagogía y experiencia global.</h2>
+      </header>
+
+      <div class="team">
+        <article class="team__member">
+          <div class="team__avatar" data-initials="MF" aria-hidden="true">MF</div>
+          <h3>Marta Franco</h3>
+          <span>Co-fundadora</span>
+          <p>Psicóloga y coach. 35 años desarrollando programas pedagógicos y de crecimiento personal en el sector educativo y clínico.</p>
+        </article>
+        <article class="team__member">
+          <div class="team__avatar" data-initials="ST" aria-hidden="true">ST</div>
+          <h3>Santiago Torres</h3>
+          <span>Fundador</span>
+          <p>Líder en orientación vocacional y diseño de experiencias educativas globales. Trayectoria en YouTooProject y Trending Tours.</p>
+        </article>
+        <article class="team__member">
+          <div class="team__avatar" data-initials="AT" aria-hidden="true">AT</div>
+          <h3>Antonio Torres</h3>
+          <span>Co-fundador</span>
+          <p>Psicólogo con 5 años identificando necesidades formativas y diseñando programas de desarrollo para equipos de alto rendimiento.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= ALIADOS ========= -->
+  <section class="section section--soft">
+    <div class="container">
+      <header class="section__head section__head--left">
+        <span class="kicker">Aliados estratégicos</span>
+        <h2 class="section__title section__title--sm">Trabajamos en red.</h2>
+      </header>
+      <div class="partners">
+        <div class="partner">YouTooProject</div>
+        <div class="partner">Trending Tours</div>
+        <div class="partner">TripleTen</div>
+        <div class="partner">Kids MBA</div>
+        <div class="partner">Coursera</div>
+        <div class="partner">Switchon</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========= AGENDAR ========= -->
+  <section class="section section--accent" id="agendar">
+    <div class="container booking">
+      <div class="booking__copy">
+        <span class="kicker kicker--light">Construyamos juntos</span>
+        <h2>Agenda un espacio con Nudo.</h2>
+        <p>30 minutos por videollamada. Te mostramos el ecosistema, paquetes y cómo encaja en tu colegio, tu familia o tu organización.</p>
+        <ul class="booking__list">
+          <li>✓ Demo en vivo de la plataforma</li>
+          <li>✓ Modelo y precios por SKU</li>
+          <li>✓ Plan de implementación 2026</li>
+        </ul>
+        <p class="booking__hint">¿Prefieres WhatsApp? <a href="https://wa.me/573125437073?text=Hola%20Nudo%2C%20quiero%20agendar%20un%20espacio" target="_blank" rel="noopener">+57 312 543 7073</a></p>
+      </div>
+
+      <form class="booking__form" id="bookingForm" action="https://formsubmit.co/alohanudo@gmail.com" method="POST" novalidate>
+        <input type="hidden" name="_subject" value="Nuevo lead Nudo - desde web" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="gracias.html" />
+        <input type="text" name="_honey" style="display:none" />
+
+        <label>
+          <span>Nombre</span>
+          <input type="text" name="nombre" required placeholder="Tu nombre" />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required placeholder="tu@email.com" />
+        </label>
+        <label>
+          <span>Teléfono / WhatsApp</span>
+          <input type="tel" name="telefono" placeholder="+57 ..." />
+        </label>
+        <label>
+          <span>Soy</span>
+          <select name="rol" required>
+            <option value="">Selecciona…</option>
+            <option>Colegio (rector/coordinador)</option>
+            <option>Familia (padre/madre)</option>
+            <option>Estudiante</option>
+            <option>Empresa</option>
+            <option>Otro</option>
+          </select>
+        </label>
+        <label>
+          <span>Institución / Organización (opcional)</span>
+          <input type="text" name="institucion" placeholder="Nombre del colegio o empresa" />
+        </label>
+        <label>
+          <span>¿Qué quieres explorar?</span>
+          <textarea name="mensaje" rows="3" placeholder="Cuéntanos en una línea…"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--lg btn--block">Agendar mi espacio</button>
+        <p class="booking__legal">Al enviar aceptas que te contactemos para coordinar la cita. No compartimos tu información.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========= FOOTER ========= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand brand--lg">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 20 C 8 8, 32 8, 32 20 C 32 32, 8 32, 8 20 Z" stroke="currentColor" stroke-width="2" fill="none"/>
+              <path d="M14 14 C 22 22, 22 22, 26 26 M26 14 C 22 22, 22 22, 14 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__name">Nudo</span>
+        </div>
+        <p class="footer__tag">Decisiones con sentido para estudiantes en transición.</p>
+      </div>
+      <div class="footer__col">
+        <h5>Ecosistema</h5>
+        <a href="#que-es">Qué es Nudo</a>
+        <a href="#ecosistema">Experiencias</a>
+        <a href="#proceso">Proceso</a>
+      </div>
+      <div class="footer__col">
+        <h5>Para quién</h5>
+        <a href="#para-quien">Colegios</a>
+        <a href="#para-quien">Familias</a>
+        <a href="#para-quien">Estudiantes</a>
+        <a href="#para-quien">Empresas</a>
+      </div>
+      <div class="footer__col">
+        <h5>Contacto</h5>
+        <a href="mailto:alohanudo@gmail.com">alohanudo@gmail.com</a>
+        <a href="https://wa.me/573125437073">+57 312 543 7073</a>
+        <a href="#agendar">Agendar →</a>
+      </div>
+    </div>
+    <div class="footer__base container">
+      <p>© 2026 Nudo. Construyendo nudos con sentido.</p>
+      <p>Diseñado y desarrollado con <span aria-hidden="true">·</span> Bogotá, Colombia</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
